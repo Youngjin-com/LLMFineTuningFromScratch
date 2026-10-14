@@ -37,7 +37,7 @@
 
 ## 그래프 한글 표시
 
-`14_PPO기반강화학습_파인튜닝.ipynb`는 `setup_korean_font()` 함수로 운영체제에 맞는 한글 글꼴(Windows: 맑은 고딕, macOS: AppleGothic, Linux: 나눔고딕)을 자동으로 지정합니다. Linux(Colab·RunPod)에서는 첫 셀이 나눔글꼴을 설치하고 matplotlib에 등록합니다. 이 함수 없이 그래프를 그리면 한글이 네모(□)로 깨집니다.
+`14_PPO기반강화학습_파인튜닝.ipynb`의 2단계 셀은 운영체제에 맞는 한글 글꼴(Windows: 맑은 고딕, macOS: AppleGothic, Linux: 나눔고딕)을 matplotlib에 지정합니다(책 2단계 코드와 같음). Linux(Colab·RunPod)에서는 1단계 셀이 나눔글꼴을 설치하고 matplotlib에 등록합니다. 글꼴을 지정하지 않고 그래프를 그리면 한글이 네모(□)로 깨집니다.
 
 ## 데이터
 
