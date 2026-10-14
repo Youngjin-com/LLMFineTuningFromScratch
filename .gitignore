@@ -1,0 +1,24 @@
+# 학습 산출물·체크포인트
+outputs/
+checkpoints/
+*-dpo/
+*-dpo-*/
+results*/
+runs/
+wandb/
+nemo_data/
+*.nemo
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# 노트북 실행 중 생기는 파일
+.ipynb_checkpoints/
+__pycache__/
+data/*.csv
+data/*.jsonl
+
+# 비밀정보
+.env
+*.key
